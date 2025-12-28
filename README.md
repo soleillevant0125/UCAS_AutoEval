@@ -1,0 +1,1 @@
+使用Tampermonkey的添加脚本功能，将UCAS_AutoEval.js内容copy到你的Tampermonkey Script中即可
